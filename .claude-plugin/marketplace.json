@@ -1,0 +1,15 @@
+{
+  "name": "onsemiro-start",
+  "owner": {
+    "name": "jhs512"
+  },
+  "description": "온세미로 Orca 운영 스킬",
+  "plugins": [
+    {
+      "name": "onsemiro-start-skills",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Orca 프로젝트 등록과 점검, GitHub 이슈 운영 스킬"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "onsemiro-start-skills",
+  "version": "0.1.0",
+  "description": "Orca 프로젝트 등록과 점검, GitHub 이슈 운영 스킬",
+  "author": {
+    "name": "jhs512"
+  },
+  "repository": "https://github.com/jhs512/onsemiro-start-2",
+  "skills": [
+    "./skills/orca-project-create",
+    "./skills/orca-project-check",
+    "./skills/orca-project-check-all",
+    "./skills/orca-item-link-issue",
+    "./skills/orca-issue-sync-status",
+    "./skills/orca-issue-needs-you",
+    "./skills/orca-issue-progress-comments"
+  ]
+}
