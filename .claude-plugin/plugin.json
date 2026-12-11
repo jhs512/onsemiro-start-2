@@ -1,6 +1,6 @@
 {
   "name": "onsemiro-start-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Orca 프로젝트 등록과 점검, GitHub 이슈 운영 스킬",
   "author": {
     "name": "jhs512"
@@ -14,6 +14,8 @@
     "./skills/orca-issue-sync-status",
     "./skills/orca-issue-needs-you",
     "./skills/orca-issue-progress-comments",
-    "./skills/orca-all-board-setup"
+    "./skills/orca-all-board-setup",
+    "./skills/orca-all-board-check",
+    "./skills/orca-all-board-update"
   ]
 }

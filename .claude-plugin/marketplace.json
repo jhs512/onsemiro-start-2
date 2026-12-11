@@ -8,7 +8,7 @@
     {
       "name": "onsemiro-start-skills",
       "source": "./",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "Orca 프로젝트 등록과 점검, GitHub 이슈 운영 스킬"
     }
   ]
