@@ -2,6 +2,11 @@
 
 Orca 마스터 봇과 프로젝트 봇을 위한 스킬 모음입니다.
 
+## 외부 세션에서 마스터 역할로 사용
+
+이 저장소를 자신의 Orca에 Git 프로젝트로 추가하거나 로컬에 클론한 뒤, 체크아웃 폴더를 Codex 또는 Claude Code에서 열면 됩니다. Claude Desktop에서는 Code 탭에서 로컬 세션으로 엽니다.
+
+[`AGENTS.md`](AGENTS.md)가 [마스터 봇 SOUL](templates/master-bot/SOUL.md)과 위임 절차를 안내합니다. Claude Code는 [`CLAUDE.md`](CLAUDE.md)에서 같은 지침을 불러옵니다. 실행하는 컴퓨터에 Orca와 `orca` CLI가 있어야 하며, 세션은 그 사용자의 Orca에서 담당 봇을 찾습니다. 먼저 “내 Orca의 프로젝트와 담당 봇 목록을 확인해 줘”라고 요청해 연결을 확인할 수 있습니다.
 ## 전역 설치
 
 공개 GitHub 저장소에서 설치합니다. 아래에서 사용하는 에이전트에 맞는 방법을 선택합니다.
