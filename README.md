@@ -32,7 +32,7 @@ npx skills@latest add https://github.com/jhs512/onsemiro-start-2.git --global --
 
 | 용도 | 스킬 |
 | --- | --- |
-| 마스터 봇 | [프로젝트 생성](skills/orca-project-create/SKILL.md), [프로젝트 하나 점검](skills/orca-project-check/SKILL.md), [전체 프로젝트 점검](skills/orca-project-check-all/SKILL.md) |
+| 마스터 봇 | [프로젝트 생성](skills/orca-project-create/SKILL.md), [프로젝트 하나 점검](skills/orca-project-check/SKILL.md), [전체 프로젝트 점검](skills/orca-project-check-all/SKILL.md), [all 보드 설정·점검·업데이트](skills/orca-all-board-setup/SKILL.md) |
 | 프로젝트 봇 | [연관 이슈 연결](skills/orca-item-link-issue/SKILL.md), [Status 갱신](skills/orca-issue-sync-status/SKILL.md), [Needs you 대응](skills/orca-issue-needs-you/SKILL.md), [진행 댓글](skills/orca-issue-progress-comments/SKILL.md) |
 
 [마스터 봇 SOUL 템플릿](templates/master-bot/SOUL.md)과 [프로젝트 봇 SOUL 템플릿](templates/project-bot/SOUL.md)도 제공합니다.
